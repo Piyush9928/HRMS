@@ -1,2 +1,29 @@
-# HRMS-App
-A full-stack Human Resource Management System (HRMS) application designed to streamline and automate organizational HR operations. The platform provides secure authentication, employee management, attendance tracking, leave management, payroll handling, and role-based access control for Admins, HRs, Managers, and Employees.
+
+# NexusHR
+
+NexusHR is split into two applications:
+
+- `frontend/`: Vite + React HRMS UI
+- `backend/`: Express + Node.js API using SQL via SQLite
+
+## Commands
+
+Run from the repository root:
+
+```bash
+npm install
+npm run dev
+npm run api
+npm run db:seed
+npm run build
+```
+
+## Backend MVC Structure
+
+- `backend/src/routes`: route definitions
+- `backend/src/controllers`: HTTP request/response handlers
+- `backend/src/models`: SQL queries and domain logic
+- `backend/src/config`: database configuration
+- `backend/src/database`: schema and seed script
+- `backend/src/utils`: shared helpers
+
